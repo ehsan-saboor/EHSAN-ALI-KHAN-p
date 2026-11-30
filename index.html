@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>StreamVault Bulk Studio — Bulk YouTube Video, Shorts, Audio &amp; Transcript Downloader</title>
+    <meta name="description" content="High-speed bulk YouTube Video, Shorts, Audio, and Direct Clean TXT Transcript downloader with HD/Best resolution selector, 1-to-N sequential file naming, and ZIP archiving." />
+    <meta property="og:title" content="StreamVault Bulk Studio" />
+    <meta property="og:description" content="High-speed bulk YouTube Video, Shorts, Audio, and Direct Clean TXT Transcript downloader with HD/Best resolution selector, 1-to-N sequential file naming, and ZIP archiving." />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <script>
+      (function () {
+        try {
+          var desc = Object.getOwnPropertyDescriptor(window, 'fetch');
+          if (desc && !desc.writable && !desc.set && desc.configurable) {
+            var nativeFetch = window.fetch.bind(window);
+            Object.defineProperty(window, 'fetch', {
+              get: function () { return nativeFetch; },
+              set: function (fn) { if (typeof fn === 'function') nativeFetch = fn; },
+              configurable: true
+            });
+          }
+        } catch (e) {}
+      })();
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Syne:wght@600;700&display=swap" rel="stylesheet">
+  </head>
+  <body class="bg-[#0B0F17] text-slate-100 antialiased selection:bg-emerald-500/30 selection:text-emerald-200">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

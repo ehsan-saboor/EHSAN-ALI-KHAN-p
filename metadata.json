@@ -1,0 +1,6 @@
+{
+  "name": "StreamVault Bulk Studio",
+  "description": "High-speed bulk YouTube Video, Shorts, Audio, and Direct Clean TXT Transcript downloader with HD/Best resolution selector, 1-to-N sequential file naming, and ZIP archiving.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
